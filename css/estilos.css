@@ -1,0 +1,18 @@
+/*Eslilo del body*/
+body{
+font-family: Arial, Helvetica, sans-serif;
+text-align: center;
+margin-top: 60px;
+}
+/*Estilo de boton e imput*/
+input,button{
+padding: 10px;
+margin: 8px;
+}
+
+#ana{
+font-size: 30px;
+font-weight: bold;
+margin-top: 20px;
+color: red;
+}
